@@ -31,7 +31,7 @@
 | Level | Feat Selection | Type | Strategy & Impact |
 | :--- | :--- | :--- | :--- |
 | **1** | **Heavy Armor Prof.**| Inherited | Mandatory to offset his 8 Dexterity. |
-| **3** | **Selective Channel** | Standard | **Essential:** Allows healing the party without healing enemies. |
+| **3** | **Combat Casting** | Standard | **The Battle Medic:** Provides a +4 bonus on Concentration checks when casting defensively. Essential for casting Cure spells or Buffs while standing directly next to enemies. |
 | **5** | **Outflank** | Teamwork | **Mandatory:** +4 hit bonus when flanking with Valerie/Main. |
 | **7** | **Shield Focus** | Standard | Adds +1 AC. Every point counts for Harrim. |
 | **9** | **Blind-Fight** | Standard | **Mandatory:** Immunity to late-game gaze attacks. |
